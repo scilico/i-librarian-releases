@@ -1,6 +1,15 @@
 # Changelog
 All notable changes to *I, Librarian Pro* will be documented in this file.
 
+## [6.1.16] - 2026-12-14
+
+### Changed
+- Paging limit has been increased to 100,000.
+- License key format has changed. Please contact support to issue a new key.
+
+### Fixed
+- This is primarily a bug fix release. Dozens of fixes and improvements.
+
 ## [6.1.15] - 2026-11-15
 
 ### Added
