@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to *I, Librarian Pro* will be documented in this file.
 
+## [6.1.18] - 2026-12-17
+
+### Fixed
+- Two JS XSS vulnerabilities responsibly reported by Adam Palmer (CWA Security, GitHub: adam-palmer1)
+
 ## [6.1.16] - 2026-12-14
 
 ### Changed
